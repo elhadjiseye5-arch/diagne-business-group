@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diagne Business Group — Lavage auto, moquette & services à Dakar</title>
+  <meta name="description" content="Diagne Business Group (DBG) à Parcelles Assainies Unité 16, Dakar : lavage auto sur place ou à domicile, lavage moquette, tapis et fauteuils, vente et location de voitures, accessoires, transfert AIBD 24h/24, assurance auto/moto et transfert d'argent. Réservez en ligne." />
+  <meta name="theme-color" content="#0B1B4D" />
+  <meta property="og:title" content="Diagne Business Group — Votre voiture mérite un bain" />
+  <meta property="og:description" content="Réservez votre lavage auto en ligne à Parcelles Assainies U16 ou à domicile. Transfert AIBD 24h/24." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#reserver">Aller à la réservation</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="top" id="top">
+    <a href="#top" class="brand" aria-label="Diagne Business Group, accueil">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 64 40"><rect x="1" y="1" width="62" height="38" rx="19" fill="none" stroke="currentColor" stroke-width="2"/><text x="32" y="27" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="18" fill="currentColor">DB<tspan fill="#2E6BFF">G</tspan></text></svg>
+      </span>
+      <span class="brand__name">Diagne<br/>Business Group</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#menu">Lavage</a>
+      <a href="#services">Services</a>
+      <a href="#astuces">Astuces</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top__cta">
+      <a class="pill pill--ghost hide-sm" href="tel:+221772845935">77 284 59 35</a>
+      <a class="pill pill--solid" href="#reserver">Réserver</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot"></span> Ouvert aujourd'hui · Parcelles Assainies U16</p>
+        <p class="hello" lang="wo">Dalal ak jàmm.</p>
+        <h1>Votre voiture<br/>mérite un <em>bain.</em></h1>
+        <p class="lead">Lavage auto à la station ou chez vous, moquettes, tapis et fauteuils, location de voitures, transfert AIBD 24h/24… <strong>Un seul numéro pour tout ce qui roule</strong> (et tout ce qui se salit).</p>
+        <div class="hero__actions">
+          <a class="btn btn--yellow" href="#reserver">Réserver un créneau <span aria-hidden="true">→</span></a>
+          <a class="btn btn--line" href="#menu">Voir les tarifs</a>
+        </div>
+        <ul class="hero__facts">
+          <li><b>1 min</b><span>pour réserver en ligne</span></li>
+          <li><b>24h/24</b><span>transfert aéroport AIBD</span></li>
+          <li><b>À domicile</b><span>on vient laver chez vous</span></li>
+        </ul>
+      </div>
+
+      <div class="bay" id="bay">
+        <div class="bay__label mono"><span>BAIE N°01</span><span id="cleanPct">Saleté : 100 %</span></div>
+        <div class="bay__stage" id="stage">
+          <svg class="car" viewBox="0 0 620 270" aria-hidden="true">
+            <defs>
+              <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3B7BFF"/>
+                <stop offset=".55" stop-color="#1E4FD8"/>
+                <stop offset="1" stop-color="#0B1B4D"/>
+              </linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#CFEFFF"/>
+                <stop offset="1" stop-color="#5AA9E6"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="310" cy="236" rx="270" ry="14" fill="#0B1B4D" opacity=".18"/>
+            <path d="M40 188 L40 156 Q42 134 72 128 L150 120 L212 70 Q222 62 244 62 L430 62 Q450 62 462 74 L512 120 L555 126 Q582 130 584 156 L584 188 Q584 198 572 198 L530 198 A52 52 0 0 0 426 198 L206 198 A52 52 0 0 0 102 198 L52 198 Q40 198 40 188 Z" fill="url(#paint)"/>
+            <path d="M226 78 L180 118 L304 118 L304 78 Z" fill="url(#glass)"/>
+            <path d="M316 78 L316 118 L484 118 L448 82 Q442 78 434 78 Z" fill="url(#glass)"/>
+            <path d="M236 84 L250 84 L222 112 L208 112 Z" fill="#fff" opacity=".55"/>
+            <path d="M340 84 L352 84 L332 112 L320 112 Z" fill="#fff" opacity=".45"/>
+            <line x1="310" y1="72" x2="310" y2="196" stroke="#0B1B4D" stroke-width="2" opacity=".5"/>
+            <rect x="262" y="132" width="26" height="6" rx="3" fill="#0B1B4D" opacity=".55"/>
+            <rect x="372" y="132" width="26" height="6" rx="3" fill="#0B1B4D" opacity=".55"/>
+            <path d="M44 146 Q46 136 66 134 L86 134 L86 148 L44 152 Z" fill="#FFE8A3"/>
+            <rect x="570" y="138" width="12" height="20" rx="4" fill="#FF5A4E"/>
+            <path d="M60 150 L560 140" stroke="#fff" stroke-width="2" opacity=".25"/>
+            <g class="wheel"><circle cx="154" cy="198" r="40" fill="#111827"/><circle cx="154" cy="198" r="22" fill="#C9D3E6"/><circle cx="154" cy="198" r="7" fill="#111827"/><path d="M154 176 V220 M132 198 H176 M138 182 L170 214 M170 182 L138 214" stroke="#111827" stroke-width="3"/></g>
+            <g class="wheel"><circle cx="478" cy="198" r="40" fill="#111827"/><circle cx="478" cy="198" r="22" fill="#C9D3E6"/><circle cx="478" cy="198" r="7" fill="#111827"/><path d="M478 176 V220 M456 198 H500 M462 182 L494 214 M494 182 L462 214" stroke="#111827" stroke-width="3"/></g>
+            <text x="311" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#fff" opacity=".85" letter-spacing="2">DK · DBG · 2026</text>
+          </svg>
+          <canvas class="mud" id="mud" aria-label="Zone de jeu : frottez pour nettoyer la voiture"></canvas>
+          <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+        </div>
+        <div class="bay__foot">
+          <p class="hint" id="hint"><span class="hand" aria-hidden="true">☝︎</span> Frottez la voiture avec la souris ou le doigt</p>
+          <button class="chip" id="autoWash" type="button">Lavage auto ⟶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Lavage auto</span><i>✦</i><span>Lavage à domicile</span><i>✦</i><span>Moquettes</span><i>✦</i><span>Tapis &amp; fauteuils</span><i>✦</i><span>Vente &amp; location</span><i>✦</i><span>Accessoires</span><i>✦</i><span>Transfert AIBD 24h/24</span><i>✦</i><span>Assurance auto &amp; moto</span><i>✦</i><span>Wave · Orange Money · Ria</span><i>✦</i>
+        <span>Lavage auto</span><i>✦</i><span>Lavage à domicile</span><i>✦</i><span>Moquettes</span><i>✦</i><span>Tapis &amp; fauteuils</span><i>✦</i><span>Vente &amp; location</span><i>✦</i><span>Accessoires</span><i>✦</i><span>Transfert AIBD 24h/24</span><i>✦</i><span>Assurance auto &amp; moto</span><i>✦</i><span>Wave · Orange Money · Ria</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ MENU / TARIFS ============ -->
+    <section class="section menu" id="menu">
+      <header class="sec-head">
+        <p class="sec-num mono">01 — La carte</p>
+        <h2>Le menu de <em>lavage</em></h2>
+        <p class="sec-sub">Choisissez votre véhicule, les prix s'ajustent. Comme au restaurant, mais ça sent le savon.</p>
+      </header>
+
+      <div class="vehicle-switch" role="radiogroup" aria-label="Type de véhicule" id="menuVehicles"></div>
+
+      <div class="board">
+        <div class="board__col" id="menuList"></div>
+        <aside class="board__side">
+          <h3 class="mono">Suppléments</h3>
+          <ul class="extras" id="menuExtras"></ul>
+          <div class="stamp">
+            <p class="mono">Lavage à domicile</p>
+            <p class="stamp__big">+<span id="homeFee">2 000</span> F</p>
+            <p>Dakar &amp; banlieue — on apporte l'eau, le savon et le sourire.</p>
+          </div>
+        </aside>
+      </div>
+      <p class="fine">Prix indicatifs en francs CFA, susceptibles d'évoluer selon l'état du véhicule. Le prix final vous est confirmé sur WhatsApp.</p>
+    </section>
+
+    <!-- ============ RÉSERVATION ============ -->
+    <section class="section book" id="reserver">
+      <header class="sec-head sec-head--light">
+        <p class="sec-num mono">02 — Réservation</p>
+        <h2>Prenez votre <em>ticket</em></h2>
+        <p class="sec-sub">5 étapes, une minute. Votre ticket est envoyé à notre équipe sur WhatsApp, qui vous confirme le créneau.</p>
+      </header>
+
+      <div class="book__grid">
+        <form class="wizard" id="wizard" novalidate>
+          <ol class="steps mono" id="stepper" aria-label="Étapes">
+            <li class="is-on">Prestation</li><li>Véhicule</li><li>Lieu</li><li>Date</li><li>Vous</li>
+          </ol>
+
+          <fieldset class="step is-on" data-step="0">
+            <legend>Que fait-on pour vous ?</legend>
+            <div class="tiles" id="svcTiles"></div>
+            <p class="sublegend">Options en plus <span>(facultatif)</span></p>
+            <div class="checks" id="extraChecks"></div>
+          </fieldset>
+
+          <fieldset class="step" data-step="1">
+            <legend>Quel véhicule ?</legend>
+            <div class="tiles tiles--veh" id="vehTiles"></div>
+            <label class="field">
+              <span>Marque / modèle <i>(facultatif)</i></span>
+              <input type="text" id="model" placeholder="ex. Toyota RAV4 grise" autocomplete="off" />
+            </label>
+          </fieldset>
+
+          <fieldset class="step" data-step="2">
+            <legend>Où ça se passe ?</legend>
+            <div class="tiles tiles--where" id="whereTiles">
+              <button type="button" class="tile" data-where="station" aria-pressed="false">
+                <span class="tile__ico" aria-hidden="true">⌂</span>
+                <b>Je viens à la station</b>
+                <small>Parcelles Assainies, Unité 16 · sans supplément</small>
+              </button>
+              <button type="button" class="tile" data-where="domicile" aria-pressed="false">
+                <span class="tile__ico" aria-hidden="true">⇢</span>
+                <b>Vous venez chez moi</b>
+                <small>Lavage à domicile · +2 000 F</small>
+              </button>
+            </div>
+            <label class="field" id="addrField" hidden>
+              <span>Adresse / quartier</span>
+              <input type="text" id="address" placeholder="ex. Cité Keur Gorgui, villa 12" autocomplete="street-address" />
+            </label>
+          </fieldset>
+
+          <fieldset class="step" data-step="3">
+            <legend>Quand ?</legend>
+            <div class="days" id="days" role="listbox" aria-label="Jour"></div>
+            <div class="slots" id="slots" role="listbox" aria-label="Heure"></div>
+            <p class="sublegend" id="hoursNote"></p>
+          </fieldset>
+
+          <fieldset class="step" data-step="4">
+            <legend>Vos coordonnées</legend>
+            <div class="row2">
+              <label class="field"><span>Prénom &amp; nom</span><input type="text" id="name" autocomplete="name" required placeholder="Awa Ndiaye" /></label>
+              <label class="field"><span>Téléphone (WhatsApp)</span><input type="tel" id="phone" autocomplete="tel" required placeholder="77 000 00 00" inputmode="tel" /></label>
+            </div>
+            <label class="field"><span>Un mot pour l'équipe <i>(facultatif)</i></span><textarea id="note" rows="3" placeholder="Taches sur le siège arrière, odeur de tabac…"></textarea></label>
+          </fieldset>
+
+          <p class="err" id="err" role="alert"></p>
+          <div class="wizard__nav">
+            <button type="button" class="btn btn--line btn--sm" id="prev">← Retour</button>
+            <button type="button" class="btn btn--yellow btn--sm" id="next">Continuer →</button>
+          </div>
+        </form>
+
+      <!-- Confirmation -->
+        <div class="done" id="done" hidden>
+          <div class="done__card">
+            <p class="mono">Ticket prêt ✓</p>
+            <h3>Plus qu'un clic, <em id="doneName">!</em></h3>
+            <p>Envoyez votre ticket <b class="mono" id="doneCode"></b> sur WhatsApp : notre équipe vous confirme le créneau rapidement. Sans confirmation de notre part, le créneau n'est pas réservé.</p>
+            <div class="done__actions">
+              <a class="btn btn--wa" id="waLink" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+              <button class="btn btn--line" type="button" id="icsBtn">Ajouter à mon agenda</button>
+              <a class="btn btn--line" id="smsLink">Envoyer par SMS</a>
+            </div>
+            <button class="link" type="button" id="restart">Faire une nouvelle réservation</button>
+          </div>
+        </div>
+
+        <!-- Ticket -->
+        <aside class="ticket" id="ticket" aria-live="polite">
+          <div class="ticket__top">
+            <p class="mono">DBG · TICKET DE LAVAGE</p>
+            <p class="ticket__code mono" id="tCode">N° — — — —</p>
+          </div>
+          <dl class="ticket__rows mono">
+            <div><dt>Prestation</dt><dd id="tSvc">—</dd></div>
+            <div><dt>Options</dt><dd id="tExt">—</dd></div>
+            <div><dt>Véhicule</dt><dd id="tVeh">—</dd></div>
+            <div><dt>Lieu</dt><dd id="tWhere">—</dd></div>
+            <div><dt>Créneau</dt><dd id="tWhen">—</dd></div>
+            <div><dt>Client</dt><dd id="tWho">—</dd></div>
+          </dl>
+          <div class="ticket__perf" aria-hidden="true"></div>
+          <div class="ticket__total">
+            <span class="mono">Total estimé</span>
+            <b id="tTotal">0 F</b>
+          </div>
+          <div class="ticket__bar" aria-hidden="true"></div>
+        </aside>
+      </div>
+
+      <div class="mine" id="mine" hidden>
+        <h3 class="mono">Mes tickets sur cet appareil</h3>
+        <ul id="mineList"></ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <header class="sec-head">
+        <p class="sec-num mono">03 — Tout sous un même toit</p>
+        <h2>Bien plus qu'une <em>station</em></h2>
+      </header>
+
+      <div class="bento">
+        <article class="b b--aibd">
+          <p class="b__tag mono">24h / 24 · 7j / 7</p>
+          <h3>Transfert aéroport AIBD</h3>
+          <p>Vol à 4h du matin ? On vous dépose ou on vous récupère à Blaise Diagne, à l'heure, bagages compris.</p>
+          <form class="aibd" id="aibdForm">
+            <div class="seg" role="radiogroup" aria-label="Sens du trajet">
+              <label><input type="radio" name="dir" value="vers l'aéroport AIBD" checked /><span>Vers AIBD</span></label>
+              <label><input type="radio" name="dir" value="depuis l'aéroport AIBD" /><span>Depuis AIBD</span></label>
+            </div>
+            <input type="text" name="place" placeholder="Votre quartier (ex. Parcelles U16)" aria-label="Lieu de prise en charge ou de dépôt" required />
+            <div class="row2">
+              <input type="datetime-local" name="when" aria-label="Date et heure" required />
+              <select name="pax" aria-label="Nombre de passagers">
+                <option>1 passager</option><option>2 passagers</option><option>3 passagers</option><option>4 passagers</option><option>5+ passagers</option>
+              </select>
+            </div>
+            <button class="btn btn--yellow btn--sm" type="submit">Demander un transfert →</button>
+          </form>
+          <svg class="b__plane" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 56 L44 50 L66 14 L76 14 L64 50 L86 48 L94 38 L100 38 L96 56 L100 74 L94 74 L86 64 L64 62 L76 98 L66 98 L44 62 L8 56 Z" fill="currentColor"/></svg>
+        </article>
+
+        <article class="b b--sale">
+          <p class="b__tag mono">Vente &amp; location</p>
+          <h3>Une voiture pour un jour, un mois… ou pour toujours.</h3>
+          <p>Citadines, berlines, SUV : à vendre ou à louer, avec ou sans chauffeur. Dites-nous votre besoin et votre budget.</p>
+          <a class="arrow-link" data-wa="Bonjour DBG, je cherche une voiture (achat / location). Mon besoin : " href="#">Parler de mon projet</a>
+        </article>
+
+        <article class="b b--home">
+          <p class="b__tag mono">Maison</p>
+          <h3>Tapis, fauteuils &amp; moquettes</h3>
+          <p>Injection-extraction, détachage, séchage. Votre salon retrouve sa couleur d'origine.</p>
+          <a class="arrow-link" href="#reserver" data-pick="tapis">Réserver un nettoyage</a>
+        </article>
+
+        <article class="b b--acc">
+          <p class="b__tag mono">Boutique</p>
+          <h3>Accessoires auto</h3>
+          <ul class="acc-list">
+            <li>Housses &amp; tapis de sol</li><li>Parfums &amp; désodorisants</li><li>Pare-soleil</li><li>Chargeurs &amp; supports</li><li>Produits d'entretien</li>
+          </ul>
+          <a class="arrow-link" data-wa="Bonjour DBG, je cherche un accessoire auto : " href="#">Demander la dispo</a>
+        </article>
+
+        <article class="b b--ins">
+          <p class="b__tag mono">Assurance</p>
+          <h3>Auto &amp; moto, avec AXA</h3>
+          <p>Souscription ou renouvellement sur place, sans paperasse inutile.</p>
+          <a class="arrow-link" data-wa="Bonjour DBG, je souhaite un devis d'assurance pour mon véhicule (auto / moto) : " href="#">Demander un devis</a>
+        </article>
+
+        <article class="b b--money">
+          <p class="b__tag mono">Transfert d'argent</p>
+          <h3>Envoyer, recevoir, retirer.</h3>
+          <div class="money">
+            <span class="m m--wave">Wave</span><span class="m m--om">Orange Money</span><span class="m m--ria">Ria</span>
+          </div>
+          <p>Pendant que votre voiture se fait belle.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ASTUCES ============ -->
+    <section class="section tips" id="astuces">
+      <header class="sec-head">
+        <p class="sec-num mono">04 — Le carnet</p>
+        <h2>Astuces de pro pour <em>rouler propre</em></h2>
+        <p class="sec-sub">Poussière, harmattan, sel marin, soleil : Dakar ne fait pas de cadeaux à votre carrosserie. Nos conseils pour tenir entre deux lavages.</p>
+      </header>
+
+      <div class="tips__filters" role="tablist" aria-label="Filtrer les astuces">
+        <button class="chip is-on" data-f="all" role="tab" aria-selected="true">Toutes</button>
+        <button class="chip" data-f="ext" role="tab" aria-selected="false">Carrosserie</button>
+        <button class="chip" data-f="int" role="tab" aria-selected="false">Intérieur</button>
+        <button class="chip" data-f="saison" role="tab" aria-selected="false">Saisons</button>
+        <button class="chip" data-f="maison" role="tab" aria-selected="false">Maison</button>
+      </div>
+      <div class="cards" id="tipCards"></div>
+    </section>
+
+    <!-- ============ FIDÉLITÉ ============ -->
+    <section class="section loyal">
+      <div class="loyal__card">
+        <div>
+          <p class="sec-num mono">05 — Fidélité</p>
+          <h2>Le 6<sup>e</sup> lavage est <em>pour nous.</em></h2>
+          <p>Demandez votre carte à tampons à la station : 5 lavages Complet ou Prestige, et le suivant est offert.</p>
+        </div>
+        <div class="stamps" aria-label="Carte de fidélité : 5 tampons puis un lavage offert">
+          <span class="s">DBG</span><span class="s">DBG</span><span class="s">DBG</span><span class="s">DBG</span><span class="s">DBG</span><span class="s s--free">OFFERT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <header class="sec-head">
+        <p class="sec-num mono">06 — Questions</p>
+        <h2>Vous vous <em>demandez…</em></h2>
+      </header>
+      <div class="faq__list">
+        <details><summary>Combien de temps dure un lavage ?</summary><p>Comptez environ 30 minutes pour un Express, 1 heure pour un Complet et 2 heures pour un Prestige. Un shampoing moquette et sièges demande une demi-journée, séchage compris.</p></details>
+        <details><summary>Ma réservation est-elle confirmée tout de suite ?</summary><p>Votre ticket est envoyé à notre équipe sur WhatsApp. Le créneau est réservé dès que nous vous répondons pour le confirmer (en général très vite pendant les heures d'ouverture).</p></details>
+        <details><summary>Le lavage à domicile, comment ça marche ?</summary><p>Nous venons avec notre matériel et nos produits. Il nous faut simplement un espace pour garer la voiture et, si possible, un point d'eau. Un supplément s'applique selon la distance.</p></details>
+        <details><summary>Comment payer ?</summary><p>En espèces, par Wave ou par Orange Money, sur place ou à la fin de la prestation à domicile.</p></details>
+        <details><summary>Je peux annuler ou décaler ?</summary><p>Bien sûr : envoyez-nous simplement un message WhatsApp ou appelez-nous, idéalement quelques heures avant le créneau.</p></details>
+        <details><summary>Le transfert AIBD fonctionne vraiment la nuit ?</summary><p>Oui, 24h/24 et 7j/7. Réservez de préférence la veille pour les départs de nuit.</p></details>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact__info">
+        <p class="sec-num mono">07 — Nous trouver</p>
+        <h2>Parcelles Assainies,<br/><em>Unité 16.</em></h2>
+        <ul class="contact__list">
+          <li><span class="mono">Tél</span><a href="tel:+221772845935">+221 77 284 59 35</a></li>
+          <li><span class="mono">Tél</span><a href="tel:+221761471987">+221 76 147 19 87</a></li>
+          <li><span class="mono">E-mail</span><a href="mailto:cheikhounadiagne597@gmail.com">cheikhounadiagne597@gmail.com</a></li>
+          <li><span class="mono">Horaires</span><span>Lun – Sam : 8h – 19h<br/>Dim : 9h – 14h<br/>Transfert AIBD : 24h/24</span></li>
+        </ul>
+        <div class="hero__actions">
+          <a class="btn btn--wa" href="https://wa.me/221772845935" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=Parcelles+Assainies+Unit%C3%A9+16+Dakar" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+      </div>
+      <div class="contact__map">
+        <iframe title="Carte : Parcelles Assainies Unité 16, Dakar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Parcelles+Assainies+Unit%C3%A9+16,+Dakar,+S%C3%A9n%C3%A9gal&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot__big">Diagne<br/>Business<br/><em>Group.</em></p>
+    <div class="foot__meta mono">
+      <p>Lavage · Location · Transfert · Assurance</p>
+      <p>© <span id="year"></span> Diagne Business Group — Dakar, Sénégal</p>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <nav class="dock" aria-label="Actions rapides">
+    <a href="tel:+221772845935">Appeler</a>
+    <a href="#reserver" class="dock__main">Réserver</a>
+    <a href="https://wa.me/221772845935" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
